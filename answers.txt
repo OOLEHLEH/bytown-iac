@@ -1,0 +1,4 @@
+Q1: Terraform detected that a container was missing and automatically created it again to make sure the infrastructure matched what was defined in the config file. Infrastructure changes should happen through code so terraform can keep track of changes and maintain the desired state all the time. 
+Q2: Terraform state is not committed to git because it contains sensitive info such as passwords. Keeping it out of git prevents the info from being put online by accident.
+Q3: Terraform creates/manages infrastructure such as containers, and VM's, while Ansible configures systems by installing software and managing settings. 
+Q4: The cloud provider secures the physical data center, while I secure my VM with updates,  managing passwords, permissions, and software.
